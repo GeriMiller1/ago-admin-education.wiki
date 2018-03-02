@@ -14,7 +14,7 @@ Do Not Ask yourself:
 * To what role should I assign this person?
 * TO what group should I assign this person to?
 
-Instead, ask:
+Instead, Ask:
 * who on campus is already worrying that?
 * Who handles authentication and authorization on campus?
 * Who runs your student information system? ...learning management system? ... financial systems? ...human resource system?
