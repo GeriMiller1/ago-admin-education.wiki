@@ -1,5 +1,7 @@
 * Avoid manual steps or workflows involving gate-keepers
 * Implement SSO
-* Do automatic provisioning for everyone, do not script against group/role 
-* Set it high enough that you do not have to worry about managing it for most users.
+* Do automatic license provisioning for everyone, do not script against group/role 
+* Do automatic Esri Access for everyone
+* Set any credit limits high enough that you do not have to worry about managing it for individual users
 * Ensure you have enough named users and licenses to satisfy demand
+* Consider using a single ArcGIS Online organization for institution, multiple ones mean more management
