@@ -1,1 +1,1 @@
-Welcome to the ago-admin-education wiki, review all pages.
+ago-admin-education wiki for edu, review all pages.
