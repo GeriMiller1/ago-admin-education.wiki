@@ -9,4 +9,4 @@ Resources:
 
 [Set up enterprise logins](http://doc.arcgis.com/en/arcgis-online/administer/enterprise-logins.htm) documentation
 
-[https://www.esri.com/training/catalog/57630434851d31e02a43ef38/configuring-enterprise-logins-for-arcgis-online-and-portal-for-arcgis/](https://www.esri.com/training/catalog/57630434851d31e02a43ef38/configuring-enterprise-logins-for-arcgis-online-and-portal-for-arcgis/) live training seminar
+[Configuring Enterprise Logins for ArcGIS Online](https://www.esri.com/training/catalog/57630434851d31e02a43ef38/configuring-enterprise-logins-for-arcgis-online-and-portal-for-arcgis/) live training seminar
