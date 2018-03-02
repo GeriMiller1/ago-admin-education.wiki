@@ -12,10 +12,9 @@ Do Not Ask yourself:
 * Do they need an ArcGIS Pro license?
 * Should I disable student accounts when they graduate?
 * To what role should I assign this person?
-* TO what group should I assign this person to?
+* To what group should I assign this person to?
 
 Instead, Ask:
-* who on campus is already worrying that?
 * Who handles authentication and authorization on campus?
 * Who runs your student information system? ...learning management system? ... financial systems? ...human resource system?
 * Collaborate with them!
