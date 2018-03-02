@@ -4,4 +4,4 @@
 * Leave the authorization processes to them by using the same authentication approach they do.
 
 Resources: 
- (needs revising)
+[Why Single Sign On for academia](https://community.esri.com/community/education/blog/2017/10/17/why-single-sign-on-for-academia-enterprise-logins) (needs revising)
