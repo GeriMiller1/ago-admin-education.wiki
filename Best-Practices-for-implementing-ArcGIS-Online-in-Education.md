@@ -1,3 +1,4 @@
+General Guidelines:
 * Avoid manual steps or workflows involving gate-keepers
 * Implement SSO
 * Do automatic license provisioning for everyone, do not script against group/role 
