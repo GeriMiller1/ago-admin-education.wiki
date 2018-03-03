@@ -1,5 +1,6 @@
 * Collaborate with IT and other business systems!
-* Think about the following:
+
+Think about the following:
 - Who is likely to be in charge or have implemented SSO on campus? 
 - What systems are already using it, as they might be helpful contact points? 
 - Why you should collaborate with them? 
