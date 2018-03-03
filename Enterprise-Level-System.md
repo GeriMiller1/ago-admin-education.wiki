@@ -16,3 +16,5 @@ Quick-fix scripts versus enterprise management scripts:
 Scripting for the Enterprise:
 * Portability, maybe not for you, but for those with whom you share the script. For example, path separator differences between Unix and Windows.
 * Robustness = Good error-handling
+
+
