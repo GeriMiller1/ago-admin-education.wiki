@@ -1,6 +1,11 @@
 * Collaborate with IT and other business systems!
-* Who is likely to be in charge or have implemented SSO on campus? What systems are already using it, as they might be helpful contact points? Why you should collaborate with them. What you can communicate to them to encourage them to collaborate with you? Was to avoid developing US vs. THEM mentality.
-* You are not the right person to do the job of determining who are active students, faculty, and staff. Someone is usually already responsible for that task on campus, usually at the central level, such as HR, to manage who is getting paid, who owes tution, who is eligible for benefits, etc.
+* Think about the following:
+- Who is likely to be in charge or have implemented SSO on campus? 
+- What systems are already using it, as they might be helpful contact points? 
+- Why you should collaborate with them? 
+- What you can communicate to them to encourage them to collaborate with you? 
+- Avoid developing US vs. THEM mentality.
+* Keep in mind that you are not the right person to do the job of determining who are active students, faculty, and staff. Someone is usually already responsible for that task on campus, usually at the central level, such as HR, to manage who is getting paid, who owes tution, who is eligible for benefits, etc.
 * Leave the authorization processes to them by using the same authentication approach they do.
 
 Resources:
