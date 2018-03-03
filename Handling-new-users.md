@@ -7,4 +7,4 @@ Goal is to automate the entire process
 * Enables Esri Access  
 * Changes users’ roles to regular “Publisher”
 
-* Use role rather than group
+* NOTE: Use role rather than group
