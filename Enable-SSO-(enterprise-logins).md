@@ -1,4 +1,4 @@
-* Collaborate with IT and other business systems!
+Collaborate with IT and other business systems!
 
 Think about the following:
 - Who is likely to be in charge or have implemented SSO on campus? 
