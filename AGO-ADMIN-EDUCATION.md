@@ -12,5 +12,9 @@ Key ideas:
 
 [Enable SSO (enterprise logins)](./Enable-SSO-(enterprise-logins))
 
+[Credits](./Credits)
+
+[Esri Access](./Esri Access)
+
 
 
