@@ -1,3 +1,13 @@
-Welcome to the ago-admin-education wiki!
+A collection of best practices, workflows and samples for administering ArcGIS Online in Education.
+
+Please review all pages.
+
+Key ideas:
+
+- Collaborate with IT
+...leverage your colleagues expertise; users already know their username/password, and IT/HR already knows who should be authorized to access the system 
+
+- Proactively Empower Users within Boundaries
+...rather than putting the onus on them to request things, and generating a bunch of reactive work for yourself
 
 [test](./Best-Practices-for-implementing-ArcGIS-Online-in-Education)
