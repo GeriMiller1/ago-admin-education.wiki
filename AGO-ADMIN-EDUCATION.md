@@ -9,6 +9,7 @@ Key ideas:
 ...rather than putting the onus on them to request things, and generating a bunch of reactive work for yourself
 
 [Best Practices for implementing ArcGIS Online in Education](./Best-Practices-for-implementing-ArcGIS-Online-in-Education)
+
 [Enable SSO (enterprise logins)](./Enable-SSO-(enterprise-logins))
 
 
