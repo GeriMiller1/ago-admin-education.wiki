@@ -8,4 +8,4 @@ Key ideas:
 - Proactively Empower Users within Boundaries
 ...rather than putting the onus on them to request things, and generating a bunch of reactive work for yourself
 
-[test](./Best-Practices-for-implementing-ArcGIS-Online-in-Education)
+[Best Practices for implementing ArcGIS Online in Education](./Best-Practices-for-implementing-ArcGIS-Online-in-Education)
