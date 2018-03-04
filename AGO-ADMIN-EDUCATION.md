@@ -16,5 +16,5 @@ Key ideas:
 
 [Esri Access](./Esri-Access)
 
-
+[Entitlements](./Entitlements)
 
