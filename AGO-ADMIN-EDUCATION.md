@@ -18,3 +18,10 @@ Key ideas:
 
 [Entitlements](./Entitlements)
 
+[Handling new users](./Handling-new-users)
+
+[LMS Integration](./LMS-Integration)
+
+[Content](./Content)
+
+[Monitoring](./Monitoring)
