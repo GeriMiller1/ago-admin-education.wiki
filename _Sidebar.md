@@ -1,3 +1,5 @@
+[AGO ADMIN EDUCATION](./AGO-ADMIN-EDUCATION)
+
 [Best Practices for implementing ArcGIS Online in Education](./Best-Practices-for-implementing-ArcGIS-Online-in-Education)
 
 [Enable SSO (enterprise logins)](./Enable-SSO-(enterprise-logins))
