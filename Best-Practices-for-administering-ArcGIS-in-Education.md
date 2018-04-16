@@ -1,5 +1,5 @@
 General Guidelines:
-* Implement SSO (enterprise logins)
+* Implement enterprise logins (SSO)
 * Provision licensing for everyone in the organization (rather than for a group/role)
 * Enable Esri Access for everyone
 * Set any credit limits high enough that you do not have to worry about managing the limit for individual users
