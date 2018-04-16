@@ -12,6 +12,8 @@
 
 [Handling new users](./Handling-new-users)
 
+[Groups](./Groups)
+
 [LMS Integration](./LMS-Integration)
 
 [Content](./Content)
