@@ -1,4 +1,4 @@
-[AGO ADMIN EDUCATION](./AGO-ADMIN-EDUCATION)
+[ARCGIS ADMIN EDUCATION](./ARCGIS-ADMIN-EDUCATION)
 
 [Best Practices for implementing ArcGIS Online in Education](./Best-Practices-for-implementing-ArcGIS-Online-in-Education)
 
