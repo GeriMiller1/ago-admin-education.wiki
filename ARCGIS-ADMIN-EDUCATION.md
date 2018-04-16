@@ -1,4 +1,4 @@
-A collection of best practices, workflows and samples for administering ArcGIS Online in Education.
+A collection of best practices, workflows and samples for administering ArcGIS in Education.
 
 Key ideas:
 
