@@ -1,3 +1,3 @@
 Welcome to the ago-admin-education wiki!
 
-Go to [AGO ADMIN EDUCATION](./AGO-ADMIN-EDUCATION)
+Go to [ARCGIS ADMIN EDUCATION](./ARCGIS-ADMIN-EDUCATION)
