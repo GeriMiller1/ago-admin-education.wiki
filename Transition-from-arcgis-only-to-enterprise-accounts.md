@@ -1,7 +1,7 @@
 * For each arcgis-only, non-admin account, create enterprise account 
-* _Create mapping between arcgis and enterprise accounts. Were arcgis accounts created for users based on their enterprise usernames? Was it a free-for-all? Are there usernames with underscores involved which will be problematic?_
+_*Create mapping between arcgis and enterprise accounts. Were arcgis accounts created for users based on their enterprise usernames? Was it a free-for-all? Are there usernames with underscores involved which will be problematic?_
 * Reassign group ownership
-* _Order is important, as you don’t want to lose sharing settings! (Add new to group, remove old from group…)_
+_*Order is important, as you don’t want to lose sharing settings! (Add new to group, remove old from group…)_
 * Reassign content ownership
 * Disable arcgis-only account 
 _* Deleting accounts is more complex, as you have to _
