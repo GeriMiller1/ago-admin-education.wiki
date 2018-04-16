@@ -12,8 +12,8 @@ Think about the following:
 Enterprise Logins - Best Practices
 
 - Use one AGOL organization for your entire institution
-*     Eliminate roadblocks to collaboration across your institution
-*     Minimize cost and time for managing AGOL
+* Eliminate roadblocks to collaboration across your institution
+* Minimize cost and time for managing AGOL
 - Auto-provision accounts for Enterprise Logins
 * Eliminate need to manually create accounts
 - Use Enterprise Logins for all AGOL users
