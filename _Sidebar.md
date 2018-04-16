@@ -1,6 +1,6 @@
 [ARCGIS ADMIN EDUCATION](./ARCGIS-ADMIN-EDUCATION)
 
-[Best Practices for implementing ArcGIS Online in Education](./Best-Practices-for-implementing-ArcGIS-Online-in-Education)
+[Best Practices for administering ArcGIS in Education](./Best-Practices-for-administering-ArcGIS-in-Education)
 
 [Enable SSO (enterprise logins)](./Enable-SSO-(enterprise-logins))
 
