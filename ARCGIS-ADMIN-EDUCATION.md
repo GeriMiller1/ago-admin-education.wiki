@@ -22,7 +22,7 @@ Key ideas:
 
 [Enable SSO (enterprise logins)](./Enable-SSO-(enterprise-logins))
 
-[ETransition from arcgis only to enterprise accounts](./Transition-from-arcgis-only-to-enterprise-accounts)
+[Transition from arcgis only to enterprise accounts](./Transition-from-arcgis-only-to-enterprise-accounts)
 
 [Credits](./Credits)
 
