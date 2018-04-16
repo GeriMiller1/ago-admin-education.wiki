@@ -18,7 +18,7 @@ Key ideas:
 - Proactively Empower Users within Boundaries
 ...rather than putting the onus on them to request things, and generating a bunch of reactive work for yourself
 
-[Best Practices for administering ArcGIS in Education](./Best Practices for administering ArcGIS in Education)
+[Best Practices for administering ArcGIS in Education](./Best-Practices-for-administering-ArcGIS-in-Education)
 
 [Enable SSO (enterprise logins)](./Enable-SSO-(enterprise-logins))
 
