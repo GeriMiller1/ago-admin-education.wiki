@@ -1,4 +1,4 @@
-A collection of best practices, workflows and samples for administering ArcGIS in Education - contributions by Peter Knoop, University of Michigan, LSA Advocacy and Research Support, and Esri Education Outreach. 
+A collection of best practices and approaches for administering ArcGIS in Education - contributions by Peter Knoop, University of Michigan, LSA Advocacy and Research Support, and Esri Education Outreach. 
 
 Goals:
 
