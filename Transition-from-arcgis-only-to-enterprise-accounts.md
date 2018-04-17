@@ -1,6 +1,6 @@
 **What happens in the background when enterprise logins are enabled?** 
 
-  * When a user logs in using their enterprise credentials for the first time, an ArcGIS Account still gets created for identity purposes that is linked to your enterprise credentials. This is not visible to the user.
+  * When a user logs in for the first time using their enterprise credentials, an ArcGIS account still gets created for identity purposes that is linked to your enterprise credentials. This is not visible to the user.
 
 **Best Practices for Transition**
 
