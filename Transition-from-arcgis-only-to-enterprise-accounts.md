@@ -13,6 +13,6 @@
   * revoke entitlement [bug in Python API right now…]
   * disable Esri access
 * Implementation strategy
-  * Transition takes time_
+  * Transition takes time
   * Do it all at once (in combination with scheduled system downtime)
   * Communicate to user: downtime, switch in login workflow/credentials
