@@ -7,8 +7,11 @@ Goals:
 - Minimize time and cost spent managing ArcGIS
 
 - Leverage the concept of Enterprise GIS
-...transition from thinking of GIS as a domain-specific solution to something that everyone in your organization might use
-...as such, GIS deserves professional IT management akin to other enterprise IT systems, such as email, file sharing, etc. 
+  * transition from thinking of GIS as a domain-specific solution to something that everyone in your organization might use
+  * as such, GIS deserves professional IT management akin to other enterprise IT systems, such as email, file sharing, etc. 
+
+- IT Knowlege
+  * Identity Assurance, Data Privacy and Security, Software Licensing, Integration with Business Systems
 
 Key ideas:
 
