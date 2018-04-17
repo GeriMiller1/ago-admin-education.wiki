@@ -1,6 +1,6 @@
 Collaborate with IT and other business systems!
 
-Think about the following:
+**Think about the following:**
 - Who is likely to be in charge or have implemented SSO on campus? 
 - What systems are already using it, as they might be helpful contact points? 
 - Why you should collaborate with them? 
@@ -9,7 +9,7 @@ Think about the following:
 * Keep in mind that you are not the right person to do the job of determining who are active students, faculty, and staff. Someone is usually already responsible for that task on campus, usually at the central level, such as HR, to manage who is getting paid, who owes tution, who is eligible for benefits, etc.
 * Leave the authorization processes to them by using the same authentication approach they do.
 
-Enterprise Logins - Best Practices
+**Enterprise Logins - Best Practices**
 
 - Use one ArcGIS Online organization for your entire institution
   * Eliminate roadblocks to collaboration across your institution
