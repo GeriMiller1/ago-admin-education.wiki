@@ -1,6 +1,6 @@
 A collection of best practices and approaches for administering ArcGIS in Education - contributions by Peter Knoop, University of Michigan, LSA Advocacy and Research Support, and Esri Education Outreach. 
 
-Goals:
+**Goals:**
 
 - Maximize access to ArcGIS
 
@@ -13,7 +13,7 @@ Goals:
 - IT Knowlege
   * Identity Assurance, Data Privacy and Security, Software Licensing, Integration with Business Systems
 
-Key ideas:
+**Key ideas:**
 
 - Collaborate with IT
 ...leverage your colleagues expertise; users already know their username/password, and IT/HR already knows who should be authorized to access the system 
