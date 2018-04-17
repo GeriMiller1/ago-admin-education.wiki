@@ -12,17 +12,17 @@ Think about the following:
 Enterprise Logins - Best Practices
 
 - Use one AGOL organization for your entire institution
-_* Eliminate roadblocks to collaboration across your institution_
-_* Minimize cost and time for managing AGOL_
+  * Eliminate roadblocks to collaboration across your institution_
+  * Minimize cost and time for managing AGOL_
 - Auto-provision accounts for Enterprise Logins
-_* Eliminate need to manually create accounts_
+  * Eliminate need to manually create accounts_
 - Use Enterprise Logins for all AGOL users
-_* Eliminate need to manually manage access when a users status changes (i.e., graduates, retires)_
-_* Keep ArcGIS sign-in enabled as a backup option for Administrators_
+  * Eliminate need to manually manage access when a users status changes (i.e., graduates, retires)_
+  * Keep ArcGIS sign-in enabled as a backup option for Administrators_
 
 Resources:
  
-[Why Single Sign On for academia](https://community.esri.com/community/education/blog/2017/10/17/why-single-sign-on-for-academia-enterprise-logins) (needs revising)
+[Why Single Sign On for academia](https://community.esri.com/community/education/blog/2017/10/17/why-single-sign-on-for-academia-enterprise-logins) 
 
 [Set up enterprise logins](http://doc.arcgis.com/en/arcgis-online/administer/enterprise-logins.htm) documentation
 
