@@ -12,13 +12,13 @@ Think about the following:
 Enterprise Logins - Best Practices
 
 - Use one AGOL organization for your entire institution
-  * Eliminate roadblocks to collaboration across your institution_
-  * Minimize cost and time for managing AGOL_
+  * Eliminate roadblocks to collaboration across your institution
+  * Minimize cost and time for managing AGOL
 - Auto-provision accounts for Enterprise Logins
-  * Eliminate need to manually create accounts_
+  * Eliminate need to manually create accounts
 - Use Enterprise Logins for all AGOL users
-  * Eliminate need to manually manage access when a users status changes (i.e., graduates, retires)_
-  * Keep ArcGIS sign-in enabled as a backup option for Administrators_
+  * Eliminate need to manually manage access when a users status changes (i.e., graduates, retires)
+  * Keep ArcGIS sign-in enabled as a backup option for Administrators
 
 Resources:
  
