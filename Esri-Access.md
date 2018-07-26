@@ -1,5 +1,5 @@
 Best Practices
 
 * Enable it for everyone
-* Hopefully soon to be part of the auto provisioning process
+* It is part of the autoprovisioning now.
 * Remember to disable it when deleting enterprise accounts, or user may have difficulty down the road that is hard to trouble-shoot
