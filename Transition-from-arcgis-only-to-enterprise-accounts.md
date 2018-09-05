@@ -10,7 +10,7 @@
   * Order is important, as you don’t want to lose sharing settings! (Add new to group, remove old from group…)
 * Reassign content ownership
 * Disable arcgis-only account - deleting accounts is more complex, as you have to:
-  * revoke entitlement [bug in Python API right now…]
+  * revoke entitlement  
   * disable Esri access
 * Implementation strategy
   * Transition takes time
